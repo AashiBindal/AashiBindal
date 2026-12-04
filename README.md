@@ -55,7 +55,7 @@ I'm curious by nature and learn best by doing. That has led me to certifications
 **Web Technologies** &nbsp;·&nbsp; <sub>HTML, CSS, JavaScript and MERN Stack fundamentals (MongoDB, Express, React, Node.js)</sub>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,mongodb,express,react,nodejs&theme=dark" alt="HTML, CSS, JavaScript, MongoDB, Express, React, Node.js"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS, JavaScripts"/>
 </p>
 
 **Tools**
@@ -152,62 +152,6 @@ I'm curious by nature and learn best by doing. That has led me to certifications
     <td>ANNAM.AI</td>
   </tr>
 </table>
-
----
-
-<h2 align="center">🏆 Hackathons & Achievements</h2>
-
-<p align="center">
-  Certificates of participation in hackathons and technology events.
-</p>
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="./assets/codespire-2025.jpg">
-        <img src="./assets/codespire-2025.jpg" width="100%" alt="CODESpire 3.0 Certificate"/>
-      </a>
-      <br/>
-      <b>12-Hour Prelude to CODESpire 3.0</b>
-      <br/>
-      <sub>GDG On Campus – AITR</sub>
-      <br/>
-      <sub>20 November 2025</sub>
-      <br/>
-      <sub>Certificate of Participation</sub>
-    </td>
-
-    <td align="center" width="33%">
-      <a href="./assets/hackverse-2026.jpg">
-        <img src="./assets/hackverse-2026.jpg" width="100%" alt="HackVerse 2026 Certificate"/>
-      </a>
-      <br/>
-      <b>HackVerse 2026</b>
-      <br/>
-      <sub>Global Online Hackathon</sub>
-      <br/>
-      <sub>Innovation Hacks Global Ecosystem Pvt. Ltd.</sub>
-      <br/>
-      <sub>Certificate of Participation</sub>
-    </td>
-
-    <td align="center" width="33%">
-      <a href="./assets/agentic-ai-2026.jpg">
-        <img src="./assets/agentic-ai-2026.jpg" width="100%" alt="Agentic AI Hackathon Certificate"/>
-      </a>
-      <br/>
-      <b>Agentic AI Hackathon '26</b>
-      <br/>
-      <sub>Product Space</sub>
-      <br/>
-      <sub>3 November 2026</sub>
-      <br/>
-      <sub>Certificate of Participation</sub>
-    </td>
-  </tr>
-</table>
-
-- Active in technical learning and collaborative development activities
 
 ---
 
