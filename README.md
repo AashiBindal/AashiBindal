@@ -132,23 +132,27 @@ I learn by doing. I keep building my technical skills and like hackathons and co
 
 ## 📊 GitHub Statistics
 
+
+## 📊 GitHub Statistics
+
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AashiBindal&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AashiBindal&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=AashiBindal&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AashiBindal&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AashiBindal&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AashiBindal&theme=tokyonight" alt="GitHub Profile Summary" width="100%"/>
+  <img src="https://streak-stats.demolab.com/?user=AashiBindal&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ### 📈 Contribution Activity
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AashiBindal&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AashiBindal&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/>
 </p>
+
+
+
+
 
 ---
 
