@@ -30,7 +30,7 @@ I'm curious by nature and learn best by doing. That has led me to certifications
 **Programming Languages**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,cs&theme=dark" alt="Python, Core Java, C, C++, C#"/>
+  <img src="https://skillicons.dev/icons?i=python,java&theme=dark" alt="Python, Core Java"/>
 </p>
 
 **Data Analytics & Libraries**
